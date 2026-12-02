@@ -16,12 +16,14 @@ Investigate a suspicious local account using Windows event logs (e.g. account cr
 
 ## Key commands / ideas
 
-- …
+- User and Groups in Windows (ElfOS)
+- Event Viewer
+    - Has codes for different events e.g. account created or login
 
 ## What I got stuck on
 
-- …
+Nothing
 
 ## Takeaways
 
-- …
+Administrator and Guest tend to be unused accounts. If there is suddenly a lot of activity on those accounts that could be suspicous
