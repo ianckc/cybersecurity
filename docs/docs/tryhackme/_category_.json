@@ -1,0 +1,8 @@
+{
+  "label": "TryHackMe",
+  "position": 4,
+  "link": {
+    "type": "generated-index",
+    "description": "Notes from TryHackMe rooms. One page per room."
+  }
+}

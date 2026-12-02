@@ -1,3 +1,8 @@
+---
+sidebar_position: 2
+title: Learning path
+---
+
 # Cybersecurity Learning Path
 
 Alternatives to [OffSec PEN-200](https://www.offsec.com/courses/pen-200/) when restarting after a break — cheaper, less time-consuming, and better for rebuilding fundamentals.

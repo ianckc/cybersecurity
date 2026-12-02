@@ -1,0 +1,8 @@
+{
+  "label": "Advent of Cyber 2026",
+  "position": 3,
+  "link": {
+    "type": "generated-index",
+    "description": "Notes from TryHackMe Advent of Cyber 2026 — one page per day (1–24 December)."
+  }
+}

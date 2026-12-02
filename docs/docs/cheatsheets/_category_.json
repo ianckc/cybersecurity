@@ -1,0 +1,8 @@
+{
+  "label": "Cheatsheets",
+  "position": 7,
+  "link": {
+    "type": "generated-index",
+    "description": "Short command and reference pages you reuse often."
+  }
+}
