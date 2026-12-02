@@ -22,7 +22,7 @@ Free beginner-friendly challenges. One note per day under this section.
 | Day | Room | Status |
 |-----|------|--------|
 | 01 | [Who's Home](./day-01-whos-home.md) | in-progress |
-| 02 | — | — |
+| 02 | [Password Security](./day-02-password-security.md) | in-progress |
 | 03 | — | — |
 | 04 | — | — |
 | 05 | — | — |
