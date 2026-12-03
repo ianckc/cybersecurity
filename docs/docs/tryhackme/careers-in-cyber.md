@@ -45,6 +45,7 @@ The reccomended path is:
 
 - [Pre Security Learning Path](https://tryhackme.com/path/outline/presecurity)
 - [Pre Security SECO Certificate](https://tryhackme.com/certification/pre-security)
+    - Promo code: `PROMO-8CBB64DD504A` use by 3rd March 2027
 - [Cyber Security 101](https://tryhackme.com/path/outline/cybersecurity101)
 - [Cyber Security 101 SEC1 Certificate](https://tryhackme.com/certification/cyber-security-101)
 - [Jr Penetration Tester](https://tryhackme.com/path/outline/jrpenetrationtester)
